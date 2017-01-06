@@ -12,6 +12,7 @@ Flasher.js sounds really cool and looks like it might be simple to get up and ru
  - [node](https://nodejs.org/en/) with npm v3 or greater
  - [USB driver installer](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 
+
  1. If you haven't already done so, [download](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) and install the USB driver for your OS. Mac users: See note below.
  2. Open the Arduino IDE and choose Preferences. Find the Additional Board Manager URLs field and enter the following URL: ``http://arduino.esp8266.com/stable/package_esp8266com_index.json``.
  3. In Tools > Board > Board Manager, search for ESP8266 and install the corresponding package.
@@ -37,6 +38,7 @@ Flasher.js sounds really cool and looks like it might be simple to get up and ru
 ``
 Inside the Node.js command prompt, use the keyboard keys up, right, and left to drive the car. Press the space bar to stop the car. Press q to quit.
 
+
 # Setting up the Feather HUZZAH with Flasher.js
 
 # Software requirements
@@ -44,11 +46,13 @@ Inside the Node.js command prompt, use the keyboard keys up, right, and left to 
  - [flasher.js](https://github.com/thingsSDK/flasher.js/releases)
  - [USB driver installer](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 
+
  1. If you haven't already done so, [download](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) and install the USB driver for your OS. Mac users: See note below.
  2. If you haven't already done so, [download](https://github.com/thingsSDK/flasher.js/releases) and install flasher.js for your OS.
  3. Visit the [Flasher.js development guide](https://guides.thingssdk.com/thingssdk_cli/getting_started.html) and the [Espruino projects page](http://www.espruino.com/Tutorials) to get a sense for how to use the platform.
  4. ???
  5. NodeBot!
+
 
 ## Note for Mac OS X users installing USB drivers
 The USB driver installation process was a little tricky for me--I ended up running the installer, then navigating to the folders created by it, finding the OS X folders, and running another installer inside there. The Arduino IDE didn't recognize the COM port at first. I tried a combination of restarting the machine with the device plugged in, changing ports, and changing cables 'til it just worked, but it wasn't clear what exactly was the magic combination that got it up and running. You can see some debugging information [here](http://community.silabs.com/t5/Interface-Knowledge-Base/Troubleshooting-the-CP210x-USB-to-UART-Bridge-VCP-Drivers-on-a/ta-p/159012). If you are unable to get this working on a Mac, see if you can borrow a PC for a bit--you only need to flash the device once.
