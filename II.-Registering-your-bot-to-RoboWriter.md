@@ -1,4 +1,4 @@
  1. From command line, run ``npm install -g iothub-explorer``
  2. Then, type in (or copy and paste) ``iothub-explorer login "HostName=huzzahbots.azure-devices.net;SharedAccessKeyName=iothubowner;SharedAccessKey=SHARED_ACCESS_KEY_GOES_HERE"`` (Replace ``SHARED_ACCESS_KEY_GOES_HERE`` with the shared access key provided to you separately.)
- 3. Then, type ``iothub-explorer create *my-cool-device-name* --connection-string`` where ``*my-cool-device-name*`` is the name of your bot. This will be displayed publicly on the dashboard, so keep it professional. Take note of this name as well as the primary key returned back from the command line tool.
- 16. Update index.js to contain your device's ID (name) and primary key.
+ 3. Then, type ``iothub-explorer create my-cool-device-name --connection-string`` where ``my-cool-device-name`` is the name of your bot (use letters and numbers only). This will be displayed publicly on the dashboard, so keep it professional. Take note of this name as well as the primary key returned back from the command line tool.
+ 16. Update the first few lines index.js to contain your device's ID (name) and primary key. If successful, your robot's motion will be tracked live at http://robowriter.azurewebsites.net.
