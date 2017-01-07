@@ -1,3 +1,5 @@
+![Bots!](https://github.com/hxlnt/feather-nodebot/blob/master/how-to_photos/car3.gif)
+
 Welcome! This wiki contains information for the one-day NodeBots Challenge sessions for CodeMash 2017! We bring the hardware, you build the bot (and keep the hardware when you're done).
 
 **The two days offer the same content: choose one!**
