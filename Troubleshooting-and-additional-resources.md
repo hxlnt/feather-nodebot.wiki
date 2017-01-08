@@ -1,15 +1,17 @@
-# Troubleshooting use of command line tools
+# Troubleshooting 
+
+## Using command line tools
 1. If you have never used node/npm before, you might have difficulty discerning when an action is complete or if there is an error. ``npm install`` commands typically show lots of text during the progress of installation end with a display of a text-based folder tree. You may see ``npm WARN`` messages: these are usually not errors but just notices. ``npm ERR`` indicates an error.
 2. Depending on your operating system/terminal program, you may have difficulty with copying and pasting commands.
  - Some programs do not allow paste via Ctrl-V; look up a reference if you aren't sure.
  - Some programs have difficulty with code copied and pasted from formatted text such as the text on this Wiki. You may not see the formatting but the command will not work correctly. If a command isn't running as it should, try pasting the code into Notepad or a code editor that strips formatting, then copying the code from the code editor into the command line.
 
-# Troubleshooting Feather HUZZAH
+## Feather HUZZAH
 1. Refer to [Adafruit's Feather HUZZAH guide](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview), which includes pinouts and information about which pins should be high/low at power on.
 2. If your board resets on its own, check the link above. Some pins do double duty and require a certain state (high/low) on power on.
 3. Note that the Adafruit Feather HUZZAH and Adafruit HUZZAH are different boards. If you're looking for information online, be sure you're reading about the Feather HUZZAH. 
 
-# Troubleshooting the motors and chassis kit
+## Motors and chassis kit
 1. If one or both motors does the opposite of what's expected (left instead of right, backward instead of forward), swap which loop on the motor it's attached to.
 2. If one or both motors is unresponsive, check wiring and motors.
  - Confirm screw terminals are closely tightly with wire firmly inside.
@@ -18,16 +20,24 @@
  - Confirm that the VCC and GND pins on the H-bridge connect to the power and ground of an external battery (not the battery powering the Feather, but a separate battery such as AA battery pack). The motor battery and Feather's battery should share a common ground.The H-bridge will likely have a red power light.
  - If after troubleshooting, you believe a motor is bad, swap it with another motor. (We have extras.)
 
-# Troubleshooting wireless connection
+## Connecting over WiFi
 1. Confirm that your laptop is connected to the same SSID you specified in the StandardFirmataWifi/wifiConfig code. 
 2. Confirm that the board is plugged in via the microUSB slot (for USB power bank) or JST connector (for LiPoly batteries). Board should have a red and blue light on.
 3. Confirm that IP address in index.js is the same as IP address you received from the Arduino IDE serial monitor. While you should retain your IP address during normal disconnection and reconnection, there is a chance your IP address may have been reassigned. In this case, you can reconnect the board to your laptop over USB, open the serial monitor and view the IP address. If it does not appear, press the reset button on the board.
 
-# Troubleshooting connection to RoboWriter
+## Connecting to RoboWriter
 1. If you get AMQP client connection errors while driving your robot, confirm that your device ID and device key in index.js are correct and appear with quote marks around them (*e.g.,* `` "20948jffioeos+FEjs9...9gQ=" ``). 
 2. In the registration step, be sure to edit the device name and the access key before running the command. Your device name should be unique and contain only numbers and letters.
 
-# Troubleshooting Johnny-Five
+## Johnny-Five
 1. Johnny-Five assumes a PWM resolution of 0-256; however, the Feather HUZZAH has a higher default PWM resolution. PWM functions may not work without some modification to the Johnny-Five library or StandardFirmataWifi. This is why the motor reverse (``wheel.rev``) and adjustable speed are not in the sample sketch.
 2. When working with analog pins, set the analog reference (``AREF``) to 1. See more information [here](http://www.samjulien.com/johnny-feather/) in the section labeled "Step 3."
 3. Refer to [the Johnny-Five documentation](http://johnny-five.io/api/). 
+
+# Additional resources
+ - [Adafruit's Feather HUZZAH guide](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview)
+ - [Azure IoT Hub](https://azure.microsoft.com/en-us/services/iot-hub/)
+ - [ESP8266 Firmata-J5 NodeBot Instructable](http://www.instructables.com/id/ESP8266-Firmata-J5-NodeBot/)
+ - [Johnny-Five documentation](http://johnny-five.io/api/)
+ - [NodeBots Challenge website for CodeMash 2016](http://nodebots.codemash.org/)
+ - [ThingsSDK (Flasher.js)](http://thingssdk.com/)
