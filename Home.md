@@ -33,7 +33,7 @@ SCHEDULE for TUESDAY, JAN. 11 (Sessions 3 & 4)
 
 ## Getting started
 
-If you're a NodeBot newbie, welcome! We'll begin the workshop with guided instruction on getting started building a NodeBot on the Feather HUZZAH and the Johnny-Five framework. There are also guided instructions for each step at the right; visit the pages numbered 1-4 in order. 
+If you're a NodeBot newbie, welcome! We'll begin the workshop with guided instruction on getting started building a NodeBot on the Feather HUZZAH and the Johnny-Five framework. There are also guided instructions for each step at the right; visit the pages numbered 0-4 in order. 
 
 If you're a NodeBots expert, feel free to build any kind of NodeBot you desire. Just remember that if you want to participate in the challenge, you should have a look at the rules at the right. 
 
