@@ -17,8 +17,9 @@
  - Confirm screw terminals are closely tightly with wire firmly inside.
  - Check pins on board--sometimes it can be difficult to read the labels and which pin they go to.
  - Confirm that the ends of the wires connected to the motors have not slipped off their loops and are not touching other metal.
- - Confirm that the VCC and GND pins on the H-bridge connect to the power and ground of an external battery (not the battery powering the Feather, but a separate battery such as AA battery pack). The motor battery and Feather's battery should share a common ground.The H-bridge will likely have a red power light.
+ - Confirm that the VCC and GND pins on the H-bridge connect to the power and ground of an external battery (not the battery powering the Feather, but a separate battery such as AA battery pack). The motor battery and Feather's battery should share a common ground. The H-bridge will likely have a red power light.
  - If after troubleshooting, you believe a motor is bad, swap it with another motor. (We have extras.)
+3. Refer to the photos folder in the feather-nodebot respository.
 
 ## Connecting over WiFi
 1. Confirm that your laptop is connected to the same SSID you specified in the StandardFirmataWifi/wifiConfig code. 
