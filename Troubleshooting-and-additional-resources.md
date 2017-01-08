@@ -26,9 +26,14 @@
 2. Confirm that the board is plugged in via the microUSB slot (for USB power bank) or JST connector (for LiPoly batteries). Board should have a red and blue light on.
 3. Confirm that IP address in index.js is the same as IP address you received from the Arduino IDE serial monitor. While you should retain your IP address during normal disconnection and reconnection, there is a chance your IP address may have been reassigned. In this case, you can reconnect the board to your laptop over USB, open the serial monitor and view the IP address. If it does not appear, press the reset button on the board.
 
-## Connecting to RoboWriter
-1. If you get AMQP client connection errors while driving your robot, confirm that your device ID and device key in index.js are correct and appear with quote marks around them (*e.g.,* `` "20948jffioeos+FEjs9...9gQ=" ``). 
-2. In the registration step, be sure to edit the device name and the access key before running the command. Your device name should be unique and contain only numbers and letters.
+## RoboWriter
+1. In the registration step, be sure you edited the device name and the access key before running the command. Your device name should be unique and contain only numbers and letters.
+2. If you get AMQP client connection errors while driving your robot, confirm that your device ID and device key in index.js are correct and appear with quote marks around them (*e.g.,* `` "20948jffioeos+FEjs9...9gQ=" ``). 
+3. If your bot isn't showing up on the [RoboWriter dashboard](http://robowriter.azurewebsites.net) but you have successfully completed the registration steps and are receiving "Client connected" feedback in command line when you drive your bot, you might have removed or not included the Azure code provided in the sample. The data is sending properly when you see a JSON string with motion commands such as "rt(14.29984)" appear as you drive the car.
+4. If your bot is appearing on the [RoboWriter dashboard](http://robowriter.azurewebsites.net) but its motion is inaccurate, keep in mind: 
+ - Turning around in a circle is considered a pivot on a single point, so if you only turn left and right without moving the car forward, you will not see forward motion represented.
+ - OK, nerdy explanation: The tracker does not truly measure distance traveled as claimed (!!!) because rotary encoders or other distance-sensing mechanisms are not part of the basic kit. It instead extrapolates distance traveled based on time elapsed between sending commands to the bot and does math based on MANY assumptions about your bot's weight, the surface it's traveling on, the speed at which the wheels rotate, etc. This could be made much more accurate with additional hardware, and in that case it would be really cool!
+ - During large workshops, WiFi is really heavily taxed, and it's possible that a command didn't make it through to Azure. It would be better to have a sophisticated queueing system if this were the real world. Fortunately, it's not the real world; it's CodeMash. :)
 
 ## Johnny-Five
 1. Johnny-Five assumes a PWM resolution of 0-256; however, the Feather HUZZAH has a higher default PWM resolution. PWM functions may not work without some modification to the Johnny-Five library or StandardFirmataWifi. This is why the motor reverse (``wheel.rev``) and adjustable speed are not in the sample sketch.
