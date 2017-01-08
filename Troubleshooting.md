@@ -1,3 +1,9 @@
+# Troubleshooting use of command line tools
+1. If you have never used node/npm before, you might have difficulty discerning when an action is complete or if there is an error. ``npm install`` commands typically show lots of text during the progress of installation end with a display of a text-based folder tree. You may see ``npm WARN`` messages: these are usually not errors but just notices. ``npm ERR`` indicates an error.
+2. Depending on your operating system/terminal program, you may have difficulty with copying and pasting commands.
+ - Some programs do not allow paste via Ctrl-V; look up a reference if you aren't sure.
+ - Some programs have difficulty with code copied and pasted from formatted text such as the text on this Wiki. You may not see the formatting but the command will not work correctly. If a command isn't running as it should, try pasting the code into Notepad or a code editor that strips formatting, then copying the code from the code editor into the command line.
+
 # Troubleshooting Feather HUZZAH
 1. Refer to [Adafruit's Feather HUZZAH guide](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview), which includes pinouts and information about which pins should be high/low at power on.
 2. If your board resets on its own, check the link above. Some pins do double duty and require a certain state (high/low) on power on.
@@ -9,7 +15,7 @@
  - Confirm screw terminals are closely tightly with wire firmly inside.
  - Check pins on board--sometimes it can be difficult to read the labels and which pin they go to.
  - Confirm that the ends of the wires connected to the motors have not slipped off their loops and are not touching other metal.
- - Confirm that the VCC and GND pins on the H-bridge connect to the power and ground of an external battery (not the one powering the Feather, though the Feather and H-bridge should have a common ground). The H-bridge will likely have a red power light.
+ - Confirm that the VCC and GND pins on the H-bridge connect to the power and ground of an external battery (not the battery powering the Feather, but a separate battery such as AA battery pack). The motor battery and Feather's battery should share a common ground.The H-bridge will likely have a red power light.
  - If after troubleshooting, you believe a motor is bad, swap it with another motor. (We have extras.)
 
 # Troubleshooting wireless connection
