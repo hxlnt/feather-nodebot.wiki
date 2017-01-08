@@ -25,6 +25,6 @@
 4. If you get AMQP client connection errors in command line, confirm that your device ID and device key in index.js are correct and appear with quote marks around them (*e.g.,* `` "20948jffioeos+FEjs9...9gQ=" ``). 
 
 # Troubleshooting Johnny-Five
-1. Johnny-Five assumes a PWM resolution of 0-256; however, the Feather HUZZAH has a higher default PWM resolution. PWM functions may not work without some modification to the Johnny-Five library or StandardFirmataWifi. This is why the motor reverse (wheel.rev) and adjustable speed are not in the sample sketch.
-2. When working with analog pins, set the analog reference (AREF) to 1. See more information [here](http://www.samjulien.com/johnny-feather/) in the section labeled "Step 3."
+1. Johnny-Five assumes a PWM resolution of 0-256; however, the Feather HUZZAH has a higher default PWM resolution. PWM functions may not work without some modification to the Johnny-Five library or StandardFirmataWifi. This is why the motor reverse (``wheel.rev``) and adjustable speed are not in the sample sketch.
+2. When working with analog pins, set the analog reference (``AREF``) to 1. See more information [here](http://www.samjulien.com/johnny-feather/) in the section labeled "Step 3."
 3. Refer to [the Johnny-Five documentation](http://johnny-five.io/api/). 
