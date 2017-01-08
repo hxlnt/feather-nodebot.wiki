@@ -1,0 +1,24 @@
+# Troubleshooting Feather HUZZAH
+1. Refer to [Adafruit's Feather HUZZAH guide](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview), which includes pinouts and information about which pins should be high/low at power on.
+2. If your board resets on its own, check the link above. Some pins do double duty and require a certain state (high/low) on power on.
+3. Note that the Adafruit Feather HUZZAH and Adafruit HUZZAH are different boards. If you're looking for information online, be sure you're reading about the Feather HUZZAH. 
+
+# Troubleshooting the motors and chassis kit
+1. If one or both motors does the opposite of what's expected (left instead of right, backward instead of forward), swap which loop on the motor it's attached to.
+2. If one or both motors is unresponsive, check wiring and motors.
+ - Confirm screw terminals are closely tightly with wire firmly inside.
+ - Check pins on board--sometimes it can be difficult to read the labels and which pin they go to.
+ - Confirm that the ends of the wires connected to the motors have not slipped off their loops and are not touching other metal.
+ - Confirm that the VCC and GND pins on the H-bridge connect to the power and ground of an external battery (not the one powering the Feather, though the Feather and H-bridge should have a common ground). The H-bridge will likely have a red power light.
+ - If after troubleshooting, you believe a motor is bad, swap it with another motor. (We have extras.)
+
+# Troubleshooting wireless connection
+1. Confirm that your laptop is connected to the same SSID you specified in the StandardFirmataWifi/wifiConfig code. 
+2. Confirm that the board is plugged in via the microUSB slot (for USB power bank) or JST connector (for LiPoly batteries). Board should have a red and blue light on.
+3. Confirm that IP address in index.js is the same as IP address you received from the Arduino IDE serial monitor. While you should retain your IP address during normal disconnection and reconnection, there is a chance your IP address may have been reassigned. In this case, you can reconnect the board to your laptop over USB, open the serial monitor and view the IP address. If it does not appear, press the reset button on the board.
+4. If you get AMQP client connection errors in command line, confirm that your device ID and device key in index.js are correct and appear with quote marks around them (*e.g.,* `` "20948jffioeos+FEjs9...9gQ=" ``). 
+
+# Troubleshooting Johnny-Five
+1. Johnny-Five assumes a PWM resolution of 0-256; however, the Feather HUZZAH has a higher default PWM resolution. PWM functions may not work without some modification to the Johnny-Five library or StandardFirmataWifi. This is why the motor reverse (wheel.rev) and adjustable speed are not in the sample sketch.
+2. When working with analog pins, set the analog reference (AREF) to 1. See more information [here](http://www.samjulien.com/johnny-feather/) in the section labeled "Step 3."
+3. Refer to [the Johnny-Five documentation](http://johnny-five.io/api/). 
