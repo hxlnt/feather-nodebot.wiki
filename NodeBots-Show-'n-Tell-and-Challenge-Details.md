@@ -8,7 +8,7 @@ During Show 'n Tell, anyone interested in the NodeBots challenge should sign up 
 To qualify for the challenge, you must:
  - Arrive for the challenge at 2:00 PM with the NodeBot you built at CodeMash. (Sorry, no bringing pre-made superbots.)
  - Have already [registered your bot with RoboWriter](https://github.com/hxlnt/feather-nodebot/wiki/3.-Registering-your-bot-to-RoboWriter). (The motion tracking code doesn't need to be present, you just need to have registered the name of your bot via the instructions in [Step 3](https://github.com/hxlnt/feather-nodebot/wiki/3.-Registering-your-bot-to-RoboWriter).)
-In the interested of fairness, each bot can only enter the challenge once. Please do not participate in the challenge both days. Don't lie, cheat, steal, or sabotage. Y'all knew that, right?
+ - Agree to play fair. Each bot can only enter the challenge once. Don't cheat, steal, or sabotage. (Y'all knew that, right?)
 
 ## Challenge details
 Coming soon!
