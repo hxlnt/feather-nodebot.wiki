@@ -8,8 +8,11 @@
 
 ## Feather HUZZAH
 1. Refer to [Adafruit's Feather HUZZAH guide](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview), which includes pinouts and information about which pins should be high/low at power on.
-2. If your board resets on its own, check the link above. Some pins do double duty and require a certain state (high/low) on power on.
+2. If your device is not showing up in the Arduino IDE (in Tools > Ports), check the following:
+ - You installed the USB driver for your OS (and, if you're on a Mac, you read the note for Mac users on the Prerequisites page).
+ - Your USB cable and port are able to transmit data (not just for power). Try different cables and ports if this is a concern.
 3. Note that the Adafruit Feather HUZZAH and Adafruit HUZZAH are different boards. If you're looking for information online, be sure you're reading about the Feather HUZZAH. 
+4. If your board resets on its own, check the link above. Some pins do double duty and require a certain state (high/low) on power on.
 
 ## Motors and chassis kit
 1. If one or both motors does the opposite of what's expected (left instead of right, backward instead of forward), swap which loop on the motor it's attached to.
@@ -25,6 +28,7 @@
 1. Confirm that your laptop is connected to the same SSID you specified in the StandardFirmataWifi/wifiConfig code. 
 2. Confirm that the board is plugged in via the microUSB slot (for USB power bank) or JST connector (for LiPoly batteries). Board should have a red and blue light on.
 3. Confirm that IP address in index.js is the same as IP address you received from the Arduino IDE serial monitor. While you should retain your IP address during normal disconnection and reconnection, there is a chance your IP address may have been reassigned. In this case, you can reconnect the board to your laptop over USB, open the serial monitor and view the IP address. If it does not appear, press the reset button on the board.
+4. Confirm that the Arduino IDE serial monitor is not still running.
 
 ## RoboWriter
 1. In the registration step, be sure you edited the device name and the access key before running the command. Your device name should be unique and contain only numbers and letters.
