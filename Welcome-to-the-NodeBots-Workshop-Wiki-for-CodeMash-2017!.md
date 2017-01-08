@@ -1,0 +1,22 @@
+![Bots!](https://github.com/hxlnt/feather-nodebot/blob/master/how-to_photos/car3.gif)
+
+Welcome! This wiki contains information for the NodeBots Workshop sessions for CodeMash 2017, brought to you by IoT enthusiasts at Microsoft! We bring the hardware, you build the bot (and keep the hardware when you're done).
+
+In this one-day hackathon-style workshop, you will work individually or in small teams to build a robotic car controlled by a microcontroller and with code written in JavaScript (Node.js). At 2:00 PM each day, we'll come together to show each other what we built and then begin the rounds of head-to-head arena battles: like capture the flag, but with a twist! At the end of the elimination rounds, we'll award one winner with a cool prize! See challenge details at the right for requirements.
+
+If you're a NodeBots expert, feel free to build any kind of NodeBot your heart desires! If you're a NodeBot newbie, welcome! We'll begin the workshop with guided instruction on getting started building a NodeBot on the Feather HUZZAH and the Johnny-Five framework. There are also guided instructions for each step at the right; visit the pages numbered 1-4 in order.
+
+Be sure to check out troubleshooting pages if you get stuck. Or ask around and make a new friend in the process!
+
+**The two days offer the same content: choose one!**
+
+SCHEDULE for TUESDAY, JAN. 10 (Sessions 1 & 2)
+
+ - 8:00 AM: Introduction and guided workshop 
+ - 10:00 AM: Independent workshop
+ - 2:00 PM: NodeBots Show 'n Tell and Challenge 
+
+SCHEDULE for TUESDAY, JAN. 11 (Sessions 3 & 4)
+ - 8:00 AM: Introduction and guided workshop 
+ - 10:00 AM: Independent workshop
+ - 2:00 PM: NodeBots Show 'n Tell and Challenge 
