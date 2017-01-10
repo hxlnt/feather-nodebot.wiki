@@ -1,12 +1,18 @@
 # Troubleshooting 
 
-## Feather HUZZAH
+## Feather HUZZAH and Arduino IDE
 1. Refer to [Adafruit's Feather HUZZAH guide](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview), which includes pinouts and information about which pins should be high/low at power on.
 2. If your device is not showing up in the Arduino IDE (in Tools > Ports), check the following:
  - You installed the USB driver for your OS (and, if you're on a Mac, you read the note for Mac users on the Prerequisites page).
  - Your USB cable and port are able to transmit data (not just for power). Try different cables and ports if this is a concern.
 3. Note that the Adafruit Feather HUZZAH and Adafruit HUZZAH are different boards. If you're looking for information online, be sure you're reading about the Feather HUZZAH. 
 4. If your board resets on its own, check the link above. Some pins do double duty and require a certain state (high/low) on power on.
+5. If you get the following message while trying to upload your sketch in the Arduino IDE, go to Tools > Ports and select the correct COM port. If no devices are showing here, see #2 above.
+```
+An error occurred while uploading the sketch
+error: espcomm_open failed
+error: espcomm_upload_mem failed
+```
 
 ## Motors and chassis kit
 1. If one or both motors does the opposite of what's expected (left instead of right, backward instead of forward), swap which loop on the motor it's attached to.
