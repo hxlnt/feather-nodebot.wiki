@@ -25,11 +25,12 @@ error: espcomm_upload_mem failed
  - If after troubleshooting, you believe a motor is bad, swap it with another motor. (We have extras.)
 3. Refer to the photos folder in the feather-nodebot respository.
 
-## Using command line tools
+## Using command line tools/npm
 1. If you have never used node/npm before, you might have difficulty discerning when an action is complete or if there is an error. ``npm install`` commands typically show lots of text during the progress of installation end with a display of a text-based folder tree. You may see ``npm WARN`` messages: these are usually not errors but just notices. ``npm ERR`` indicates an error.
 2. Depending on your operating system/terminal program, you may have difficulty with copying and pasting commands.
  - Some programs do not allow paste via Ctrl-V; look up a reference if you aren't sure.
  - Some programs have difficulty with code copied and pasted from formatted text such as the text on this Wiki. You may not see the formatting but the command will not work correctly. If a command isn't running as it should, try pasting the code into Notepad or a code editor that strips formatting, then copying the code from the code editor into the command line.
+3. Be sure you have moved into the directory containing your code (ex: ``cd feather-nodebots``) before running ``node index.js``.
 
 ## Connecting over WiFi
 1. Confirm that your laptop is connected to the same SSID you specified in the StandardFirmataWifi/wifiConfig code. 
