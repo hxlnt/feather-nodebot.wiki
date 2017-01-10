@@ -4,9 +4,9 @@
 
 Welcome! This wiki is a companion to the NodeBots Workshop sessions for CodeMash 2017, sponsored by Microsoft! We bring the hardware, you build the bot. (And you even get to keep the hardware when you're done!)
 
-In this one-day hackathon-style workshop, you will work individually or in small teams to build a robotic car controlled by a microcontroller and with code written in JavaScript (Node.js). You'll also see a quick demo of a retro-themed robot motion-tracking dashboard powered by Azure IoT Hub, which we'll use to visualize the paths of everyone's bots throughout the day.
+In this one-day hackathon-style workshop, you will work in small teams to build a robotic car controlled by a microcontroller and with code written in JavaScript (Node.js). You'll also see a quick demo of a retro-themed robot motion-tracking dashboard powered by Azure IoT Hub, which we'll use to visualize the paths of everyone's bots throughout the day.
 
-The first portion of the class will consist of a guided workshop. In the second portion, you'll have free time to build and hack, pulling in additional materials and parts to customize your bot beyond the basic kit. At 2:00 PM each day, we'll stop and come together to show off what we built. Finally, for anyone who's up to the challenge, we'll begin rounds of head-to-head arena battles, pitting NodeBot against NodeBot in a challenge of dexterity and defense: like capture the flag, but with a twist! At the end of the elimination rounds, we'll award one winner with a cool prize! See challenge details at the right for more information.
+The first portion of the class will consist of a guided workshop. In the second portion, you'll have free time to build and hack, pulling in additional materials and parts to customize your bot beyond the basic kit. At 2:00 PM each day, we'll stop and come together to show off what we built. Finally, for anyone who's up to the challenge, we'll begin rounds of head-to-head arena battles, pitting NodeBot against NodeBot in a challenge of dexterity and defense: like capture the flag, but with a twist! At the end of the elimination rounds, we'll name a winner! See challenge details at the right for more information.
 
 ## Goals for the workshop
 
