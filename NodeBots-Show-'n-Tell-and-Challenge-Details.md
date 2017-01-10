@@ -2,7 +2,7 @@
 At 2:00 PM each day, we'll stop our work and put our bots on display for all to see. Don't worry about the "tell" part of the show 'n tell--there won't be any presentations! But feel free to socialize with your fellow bot-makers and ask them how they did what they did.
 
 # The NodeBots Challenge 
-During Show 'n Tell, anyone interested in the NodeBots challenge should sign up with one of the workshop leaders. We'll start once the Show 'n Tell wraps up. Each day, the winner or winning team of the NodeBots challenge will receive a prize!
+During Show 'n Tell, anyone interested in the NodeBots challenge should sign up with one of the workshop leaders. We'll start once the Show 'n Tell wraps up. We'll name one winner each day!
 
 ## To qualify
 To qualify for the challenge, you must:
