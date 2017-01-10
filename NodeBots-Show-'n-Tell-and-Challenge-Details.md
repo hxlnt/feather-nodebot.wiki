@@ -11,4 +11,9 @@ To qualify for the challenge, you must:
  - Agree to play fair. Each bot can only enter the challenge once. Don't cheat, steal, or sabotage. (Y'all knew that, right?)
 
 ## Challenge details
-Coming soon!
+ - Round 1: It's a Donut Delivery Derby! There will be square arena on the floor, approx. 4 ft. x 4 ft. Your bot will be on one side of the arena, your opponent's bot on the other. You each have two goal areas, located in the corners opposite from the side on which you start. Your challenge is to drive your bot to the center of the arena where a pile of plastic donuts is located. Then, push, pick up, throw, pull, or otherwise transport one donut to each of your two goals in 3 minutes or less. If neither bot achieves this feat in 3 minutes, the bot who has pushed a majority of donuts beyond the middle line wins. Rounds will be played bracket style until half of participants are eliminated. The other half move on to Round 2...
+ - Round 2: The rules are the same, but now there are 5 donuts on a spindle. You'll have to knock them over before you can drag, push, or pull any of them toward your goals.
+
+Note that rounds may be repeated depending on the number of participants.
+
+
