@@ -2,7 +2,7 @@
 
 ## Feather HUZZAH and Arduino IDE
 1. Refer to [Adafruit's Feather HUZZAH guide](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/overview), which includes pinouts and information about which pins should be high/low at power on. 
-2. **Unplug the Feather from other electronics if you need reflash it.**
+2. Unplug the Feather from other electronics if you need reflash it.
 3. If your device is not showing up in the Arduino IDE (in Tools > Ports), check the following:
  - You installed the USB driver for your OS (and, if you're on a Mac, you read the note for Mac users on the Prerequisites page).
  - Your USB cable and port are able to transmit data (not just for power). Try different cables and ports if this is a concern.
@@ -33,10 +33,11 @@ error: espcomm_upload_mem failed
 3. Be sure you have moved into the directory containing your code (ex: ``cd feather-nodebots``) before running ``node index.js``.
 
 ## Connecting over WiFi
-1. Confirm that your laptop is connected to the same SSID you specified in the StandardFirmataWifi/wifiConfig code. 
-2. Confirm that the board is plugged in via the microUSB slot (for USB power bank) or JST connector (for LiPoly batteries). Board should have a red and blue light on.
-3. Confirm that IP address in index.js is the same as IP address you received from the Arduino IDE serial monitor. While you should retain your IP address during normal disconnection and reconnection, there is a chance your IP address may have been reassigned. In this case, you can reconnect the board to your laptop over USB, open the serial monitor and view the IP address. If it does not appear, press the reset button on the board.
-4. Confirm that the Arduino IDE serial monitor is not still running.
+1. If you receive an error while trying to connect that says something about events.js and that "you may need to reflash your board" you are likely receiving a timeout error. In index.js line 19, change the timeout time from 30000 to 50000 or 60000.
+2. Confirm that your laptop is connected to the same SSID you specified in the StandardFirmataWifi/wifiConfig code. 
+3. Confirm that the board is plugged in via the microUSB slot (for USB power bank) or JST connector (for LiPoly batteries). Board should have a red and blue light on.
+4. Confirm that IP address in index.js is the same as IP address you received from the Arduino IDE serial monitor. While you should retain your IP address during normal disconnection and reconnection, there is a chance your IP address may have been reassigned. In this case, you can reconnect the board to your laptop over USB, open the serial monitor and view the IP address. If it does not appear, press the reset button on the board.
+5. Confirm that the Arduino IDE serial monitor is not still running.
 
 ## Johnny-Five
 1. Johnny-Five assumes a PWM resolution of 0-256; however, the Feather HUZZAH has a higher default PWM resolution. PWM functions may not work without some modification to the Johnny-Five library or StandardFirmataWifi. This is why the motor reverse (``wheel.rev``) and adjustable speed are not in the sample sketch.
