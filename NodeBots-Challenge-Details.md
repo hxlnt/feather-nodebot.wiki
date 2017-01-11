@@ -1,8 +1,5 @@
-# Show 'n Tell
-At 2:00 PM each day, we'll stop our work and put our bots on display for all to see. Don't worry about the "tell" part of the show 'n tell--there won't be any presentations! But feel free to socialize with your fellow bot-makers and ask them how they did what they did.
-
 # The NodeBots Challenge 
-During Show 'n Tell, anyone interested in the NodeBots challenge should sign up with one of the workshop leaders. We'll start once the Show 'n Tell wraps up. We'll name one winner each day!
+After lunch, sign-ups for the NodeBots challenge will begin. Then, at 2:00 PM, we'll stop our work and move outside for the NodeBots challenge. 
 
 ## To qualify
 To qualify for the challenge, you must:
@@ -12,5 +9,4 @@ To qualify for the challenge, you must:
 
 ## Challenge details
 It's a Donut Delivery Derby! There will be square arena on the floor, approx. 4 ft. x 4 ft. Your bot will be on one side of the arena, your opponent's bot on the other. You each have two goal areas, located in the corners opposite from the side on which you start. Your challenge is to drive your bot to the center of the arena where a pile of plastic donuts is located. Then, push, pick up, throw, pull, or otherwise transport one donut to each of your two goals in 3 minutes or less. If neither bot achieves this feat in 3 minutes, the bot who has pushed a majority of donuts beyond the middle line wins. Rounds will be played bracket style until half of participants are eliminated. The challenges will continue round to round until the last 2 to 3 bots remain. They'll face off for a final challenge that will determine the winner.
-
 
